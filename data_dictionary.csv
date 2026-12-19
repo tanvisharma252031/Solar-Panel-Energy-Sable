@@ -1,0 +1,6 @@
+column,unit,description
+date,date,Calendar day (15 May to 17 Jun 2020)
+sunshine_hours,hours,Peak sun hours = sum of irradiation over the day (kWh/m2); equivalent hours of full 1 kW/m2 sunshine
+temperature_c,deg C,Mean ambient temperature while the sun is up (irradiation >= 0.05 kW/m2)
+energy_kwh,kWh,"TARGET. Plant 1 total AC energy for the day, integrated from 22 inverters at 15-minute resolution"
+hours_above_120wm2,hours,"Extra column: hours with irradiation >= 0.12 kW/m2 (simple duration-based sunshine, used for a robustness check)"
